@@ -115,7 +115,7 @@ const LandingPage = ({ isAuth }: { isAuth: boolean }) => {
                             <div className="flex flex-col ">
                                 <div>
                                     <p className="text-secondary">About Me</p>
-                                    <p>Computer Science graduate with 3+ years of experience in data analytics, business intelligence, and process automation. Experienced in transforming large-scale datasets into actionable business insights using SQL, Python, Google BigQuery, Excel, and Power BI. Passionate about eliminating repetitive manual work by building automated workflows and scalable data solutions that improve operational efficiency and support data-driven decision-making. Recently worked as a CRM Data Analyst at Blibli, focusing on customer analytics and performance optimization.</p>
+                                    <p>Information Systems graduate with 2+ years of experience across data analytics, business intelligence, software development, and process automation. Skilled in transforming business requirements into practical technology solutions, from analyzing large-scale datasets and developing interactive dashboards to building automated workflows and digital applications. Proficient in SQL, Python, Google BigQuery, Excel, Power BI, and various development tools. Passionate about leveraging technology to solve business problems, streamline operations, and create scalable, data-driven solutions. Experienced in contributing to projects across e-commerce, enterprise systems, and business process digitalization.</p>
                                 </div>
 
                                 <div className="last-section-right flex flex-row mt-12 items-center justify-center">
