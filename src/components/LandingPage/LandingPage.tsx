@@ -115,7 +115,7 @@ const LandingPage = ({ isAuth }: { isAuth: boolean }) => {
                             <div className="flex flex-col ">
                                 <div>
                                     <p className="text-secondary">About Me</p>
-                                    <p>Information Systems graduate with 2+ years of experience across data analytics, business intelligence, software development, and process automation. Skilled in transforming business requirements into practical technology solutions, from analyzing large-scale datasets and developing interactive dashboards to building automated workflows and digital applications. Proficient in SQL, Python, Google BigQuery, Excel, Power BI, and various development tools. Passionate about leveraging technology to solve business problems, streamline operations, and create scalable, data-driven solutions. Experienced in contributing to projects across e-commerce, enterprise systems, and business process digitalization.</p>
+                                    <p>Information Systems graduate with 2+ years of experience in data analytics, business intelligence, software development, and process automation. Skilled in SQL, Python, Power BI, and Google BigQuery, with a strong ability to translate business needs into practical technology solutions. Passionate about leveraging technology to solve problems, streamline processes, and drive business growth.</p>
                                 </div>
 
                                 <div className="last-section-right flex flex-row mt-12 items-center justify-center">
