@@ -28,14 +28,14 @@ const LandingPage = ({ isAuth }: { isAuth: boolean }) => {
             <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-black/70 to-transparent z-20" />
 
 
-            {/* <div className=" details-Section absolute top-20 right-0 h-max w-[65%]  p-10 z-1000 flex flex-col gap-8">
+            <div className=" details-Section absolute top-20 right-0 h-max w-[65%]  p-10 z-1000 flex flex-col gap-8">
                 <div className="flex flex-col mb-6">
                     <div className="flex flex-row gap-5 justify-between items-end py-4">
                         <h1 className="text-white font-josefinSans text-8xl uppercase font-bold">Rakha Davin</h1>
-                        <Link href="https://drive.google.com/file/d/1EQ7PrD3OVSMRDFzLEX2PVHqXFu7SYEhg/view?usp=drive_link" target="_blank" className="text-white underline text-sm font-light">View CV</Link>
+                        <Link href="https://drive.google.com/file/d/1EQ7PrD3OVSMRDFzLEX2PVHqXFu7SYEhg/view?usp=drive_link" target="_blank" className="text-white underline text-sm font-light"></Link>
                     </div>
                     <div className="h-px w-full bg-white/30" />
-                </div> */}
+                </div>
 
 
                 <div className="flex flex-col justify-evenly h-max">
